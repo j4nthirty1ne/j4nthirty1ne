@@ -1,19 +1,21 @@
 <!-- Banner -->
 
+<!--  GIF Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Jan%20(Dina%20Pisethi)&fontSize=40&fontColor=ffffff"/>
+  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMG1hbnd6NTJuNjdtc3A3czFhcG96ZTFzcTVnOWhtMDh5cjFjMnF0MCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Qn74oPyaKYBpVWdA7t/giphy.gif" width="100%" />
 </p>
 
 <h1 align="center">👋 Hi, I'm DINA PISETHI aka Jan</h1>
-<h3 align="center">💻 IT Student | Future Full-Stack Developer | Cybersecurity Enthusiast</h3>
+<h3 align="center">💻 IT Engineering Student | junior Full-Stack Developer | Future Cybersecurity</h3>
 
 ---
 
 ## 🧠 About Me
 
-* 🎓 3rd Year IT Student at RUPP
+* 🎓 3rd Year ITE Student at RUPP
+* 🎓 CyberSecurity Student at ISTAD
 * 💡 Passionate about **Web Development, AI, and Cybersecurity**
-* 🚀 Currently building: **E-commerce (iShop)** & **Security Tools**
+* 🚀 Currently Intern as API Engineering at [**RESUMELY**](https://www.resumely.app/)
 * 📚 Learning: **React, Spring Boot, PostgreSQL, CI/CD**
 * 🎯 Goal: Become a **Full-Stack Developer & Security Engineer**
 
@@ -22,7 +24,18 @@
 ## ⚡ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,js,html,css,react,spring,postgres,git,github,linux,vscode,figma" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,js,ts,react,vite,nodejs,express,php,laravel,java,spring,prisma,supabase&perline=16" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,c,cpp,docker,postman,git,github,linux,bash,powershell,kali,vscode&perline=16" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Nmap-1F4B99?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Caido-111111?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logoColor=white"/>
 </p>
 
 ---
@@ -66,8 +79,9 @@
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+  <a href="https://facebook.com/dina.pisethi.dps"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
+  <a href="https://t.me/Dina_Pisethi"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/dina-pisethi-623883358"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="#"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 </p>
 
@@ -86,7 +100,6 @@
 > "Build skills first, opportunities will follow."
 
 ---
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer"/>
+  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGhia2JtbmwzMDl2eWFsOHU3djFoNmJtZno2cnNlbG1od3FwaHFjYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/a3IWyhkEC0p32/giphy.gif" width="100%" />
 </p>
